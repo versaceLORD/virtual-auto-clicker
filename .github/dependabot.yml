@@ -15,6 +15,13 @@ updates:
       mstest:
         patterns:
           - MSTest*
+    # Microsoft.Extensions.* majors follow the .NET version. A newer major on the
+    # current runtime bundles its own System.* assemblies and bloats the app, so
+    # only take patches/minors; bump the major together with the target framework.
+    ignore:
+      - dependency-name: Microsoft.Extensions.*
+        update-types:
+          - version-update:semver-major
 
   # Workflows pin actions to commit SHAs; Dependabot updates the SHA and the version comment.
   - package-ecosystem: github-actions
