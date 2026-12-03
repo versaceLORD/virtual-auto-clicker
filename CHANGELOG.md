@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.1.0
+
+### Fixed
+
+* Clicks in Unity games (e.g. Firestone) landed at the real cursor position instead of the given coordinates. A `WM_MOUSEMOVE` to the target position is now sent before each click.
+
+### Changed
+
+* Removed NuGet lock files; packages are restored only from nuget.org via `nuget.config`, at the exact versions in `Directory.Packages.props`.
+
 ## 2.0.0
 
 Full modernization of the code base.

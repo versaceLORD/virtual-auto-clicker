@@ -16,9 +16,8 @@
     <ArtifactsPath>$(MSBuildThisFileDirectory)artifacts</ArtifactsPath>
 
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
-    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
 
-    <Version>2.0.0</Version>
+    <Version>2.1.0</Version>
     <Authors>Emil Widehov</Authors>
     <Product>Virtual Auto Clicker</Product>
     <Copyright>Copyright 2020-2026 Emil Widehov</Copyright>
