@@ -8,6 +8,7 @@ namespace VirtualAutoClicker.Interop;
 /// </summary>
 internal static partial class NativeMethods
 {
+    public const uint WmMouseMove = 0x0200;
     public const uint WmLButtonDown = 0x0201;
     public const uint WmLButtonUp = 0x0202;
     public const nuint MkLButton = 0x0001;
